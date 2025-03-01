@@ -1,0 +1,36 @@
+# Local caches and envs
+.venv/
+env/
+__pycache__/
+.pytest_cache/
+
+# Python artifacts
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+sdist/
+
+# Lockfiles
+Pipfile.lock
+poetry.lock
+
+# Coverage and test
+.coverage*
+htmlcov/
+.cache/
+.tox/
+.nox/
+.mypy_cache/
+
+# Logs and dbs
+*.log
+*.sqlite3
+
+# Misc
+__pypackages__/
+.ipynb_checkpoints/
+.pyrightcache/
+src/*.egg-info/

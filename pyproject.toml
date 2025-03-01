@@ -1,0 +1,11 @@
+[project]
+name = "dup-folder-cleaner"
+version = "0.1.0"
+description = "Find duplicate folders by content signature"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name="emberfieldui"}]
+
+[project.scripts]
+dupclean = "dupclean.cli:main"
+
