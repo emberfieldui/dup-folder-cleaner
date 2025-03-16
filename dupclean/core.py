@@ -55,7 +55,7 @@ def compute_folder_signature(folder: Path) -> Tuple[int, Tuple[Tuple[str, int, s
 
 
 def walk_folders(root: Path) -> Iterator[Path]:
-    for p in root.iterdir():
+    # One level deep on purpose; recursive would be slower and noisier for big roots
+    for p in sorted(root.iterdir()):
         if p.is_dir():
             yield p
-
